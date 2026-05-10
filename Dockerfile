@@ -1,5 +1,5 @@
 # Vigil v1.1 — Ubuntu 24.04 + Node.js 22 + Security Tools
-FROM ubuntu:24.04
+FROM ubuntu:26.04
 
 ENV DEBIAN_FRONTEND=noninteractive
 ENV NODE_ENV=production
